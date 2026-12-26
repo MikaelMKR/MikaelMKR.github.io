@@ -1,0 +1,97 @@
+:root {
+  /* Colors - Surfaces */
+  --bg-canvas-dark: #181a1c;
+  --bg-surface-dark: #222529;
+  --bg-surface-elevated: #373435;
+  --bg-canvas-light: #fefefe;
+  --bg-surface-light: #eef3f5;
+
+  /* Colors - Borders */
+  --border-subtle-dark: #42525b;
+  --border-subtle-light: #d1dce2;
+  --border-accent: #0cb3f5;
+
+  /* Colors - Text */
+  --text-brand: #0cb3f5;
+  --text-brand-ice: #c8e8fb;
+  --text-brand-on-light: #006482;
+  --text-on-dark-primary: #fefefe;
+  --text-on-dark-secondary: #b8c2c8;
+  --text-on-light-primary: #181a1c;
+  --text-on-light-secondary: #536069;
+
+  /* Colors - Actions */
+  --action-primary-bg: #0cb3f5;
+  --action-primary-hover: #71d8ff;
+  --action-primary-text: #181a1c;
+  --action-secondary-text: #fefefe;
+  --action-secondary-border: #42525b;
+
+  /* Spacing */
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --space-64: 64px;
+  --space-96: 96px;
+
+  /* Radii */
+  --radius-4: 4px;
+  --radius-8: 8px;
+  --radius-999: 999px;
+
+  /* Fonts */
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-sans: 'Inter', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-canvas-dark);
+  color: var(--text-on-dark-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-width: 320px;
+  overflow-x: hidden;
+  background-color: var(--bg-canvas-dark);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
