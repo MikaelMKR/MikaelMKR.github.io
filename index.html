@@ -9,17 +9,708 @@
       content="Engenharia Mecatrônica aplicada a desenvolvimento web, automação e pré-impressão offset. Da primeira ideia à entrega pronta para produção."
     />
     <link rel="icon" type="image/svg+xml" href="./favicon-dark.svg" />
-    <link rel="icon" type="image/svg+xml" href="./favicon-dark.svg" media="(prefers-color-scheme: dark)" />
-    <link rel="icon" type="image/svg+xml" href="./favicon-light.svg" media="(prefers-color-scheme: light)" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="./favicon-dark.svg"
+      media="(prefers-color-scheme: dark)"
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="./favicon-light.svg"
+      media="(prefers-color-scheme: light)"
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Inter:wght@400;600&family=Space+Grotesk:wght@700&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <div id="top">
+      <!-- Fixed Header -->
+      <header class="site-header">
+        <div class="site-header-inner">
+          <div class="header-brand-row">
+            <a href="#top" class="brand-logo" data-scroll-top aria-label="MKR">
+              <img
+                src="./assets/mkr-logo-nav.svg"
+                alt="MKR"
+                class="brand-logo-img"
+              />
+            </a>
+
+            <div class="lang-switch" role="group" aria-label="Language">
+              <button type="button" class="lang-btn active" data-lang-btn="pt">
+                PT
+              </button>
+              <span class="lang-sep">/</span>
+              <button type="button" class="lang-btn" data-lang-btn="en">
+                EN
+              </button>
+            </div>
+
+            <div class="mobile-header-actions">
+              <button
+                type="button"
+                class="mobile-contact-btn"
+                data-scroll-to="contato"
+                data-i18n="nav.contact"
+              >
+                Contato
+              </button>
+              <button
+                type="button"
+                class="hamburger-btn"
+                id="hamburger-btn"
+                aria-expanded="false"
+                aria-label="Abrir menu"
+              >
+                ☰
+              </button>
+            </div>
+          </div>
+
+          <nav class="nav-links" id="nav-links" aria-label="Navegação principal">
+            <button
+              type="button"
+              class="nav-link"
+              data-scroll-to="servicos"
+              data-i18n="nav.services"
+            >
+              Serviços
+            </button>
+            <button
+              type="button"
+              class="nav-link"
+              data-scroll-to="portfolio"
+              data-i18n="nav.portfolio"
+            >
+              Portfólio
+            </button>
+            <button
+              type="button"
+              class="nav-link"
+              data-scroll-to="processo"
+              data-i18n="nav.process"
+            >
+              Processo
+            </button>
+            <button
+              type="button"
+              class="nav-link"
+              data-scroll-to="contato"
+              data-i18n="nav.contact"
+            >
+              Contato
+            </button>
+          </nav>
+        </div>
+      </header>
+
+      <div class="header-spacer" aria-hidden="true"></div>
+
+      <main>
+        <!-- Hero -->
+        <section class="section-dark hero-section">
+          <div class="section-inner hero-inner">
+            <div class="hero-main">
+              <div class="hero-copy">
+                <div class="hero-badge">
+                  <span class="hero-badge-dot" aria-hidden="true">●</span>
+                  <span class="hero-badge-text" data-i18n="hero.badge">
+                    WEB • AUTOMAÇÃO • DESIGN OFFSET
+                  </span>
+                </div>
+
+                <div class="hero-slogan">
+                  <h1 class="hero-h1">
+                    <span data-i18n="hero.titleLine1">Projetado para</span>
+                    <span class="hero-h1-accent" data-i18n="hero.titleLine2">
+                      funcionar.
+                    </span>
+                  </h1>
+                  <p class="hero-h2" data-i18n="hero.subtitle">
+                    Não apenas para parecer.
+                  </p>
+                </div>
+
+                <p class="hero-description" data-i18n="hero.description">
+                  Engenharia Mecatrônica aplicada a desenvolvimento web, automação
+                  e pré-impressão offset. Da primeira ideia à entrega pronta para
+                  produção.
+                </p>
+
+                <div class="hero-actions">
+                  <button
+                    type="button"
+                    class="btn btn-primary"
+                    data-scroll-to="portfolio"
+                  >
+                    <span data-i18n="hero.ctaPrimary">Ver Projetos</span>
+                    <span class="btn-arrow" aria-hidden="true">→</span>
+                  </button>
+                  <button
+                    type="button"
+                    class="btn btn-secondary"
+                    data-scroll-to="contato"
+                  >
+                    <span data-i18n="hero.ctaSecondary">
+                      Falar sobre um projeto
+                    </span>
+                    <span class="btn-arrow" aria-hidden="true">↗</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="hero-blueprint">
+                <img
+                  src="./assets/hero-hex-desktop.svg"
+                  alt=""
+                  class="hero-blueprint-img hero-blueprint-img-desktop"
+                />
+                <img
+                  src="./assets/hero-hex-mobile.svg"
+                  alt=""
+                  class="hero-blueprint-img hero-blueprint-img-mobile"
+                />
+                <span class="blueprint-label-top" data-i18n="hero.figTop">
+                  FIG 01 / GEOMETRIA MKR
+                </span>
+                <span class="blueprint-label-bottom" data-i18n="hero.figBottom">
+                  MKR—01   ·   ESTUDO DE FORMA
+                </span>
+              </div>
+            </div>
+
+            <div class="hero-disciplines" id="hero-disciplines">
+              <div class="discipline-item">
+                <span class="discipline-num">01</span>
+                <span class="discipline-label" data-i18n="hero.d1">
+                  Entrega ágil (48h–7d)
+                </span>
+              </div>
+              <div class="discipline-item">
+                <span class="discipline-num">02</span>
+                <span class="discipline-label" data-i18n="hero.d2">
+                  Código limpo &amp; responsivo
+                </span>
+              </div>
+              <div class="discipline-item">
+                <span class="discipline-num">03</span>
+                <span class="discipline-label" data-i18n="hero.d3">
+                  Escopo &amp; prazo fechados
+                </span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 01 / Services -->
+        <section id="servicos" class="section-light services-section">
+          <div class="section-inner services-inner">
+            <div class="section-header">
+              <span class="eyebrow eyebrow-light" data-i18n="services.eyebrow">
+                01 / SERVIÇOS
+              </span>
+              <h2 class="section-title section-title-light" data-i18n="services.title">
+                A abordagem MKR
+              </h2>
+              <p
+                class="section-subtitle section-subtitle-light"
+                data-i18n="services.subtitle"
+              >
+                Três frentes de trabalho, uma só premissa: projetar para o uso real.
+              </p>
+            </div>
+
+            <div class="services-grid">
+              <article class="service-card">
+                <div class="service-card-top">
+                  <div class="service-icon-box">
+                    <img
+                      src="./assets/service-web.svg"
+                      alt=""
+                      class="service-icon-img"
+                    />
+                  </div>
+                  <span class="service-num">01</span>
+                </div>
+                <div class="service-body">
+                  <h3 class="service-title" data-i18n="services.s1.title">
+                    Web &amp; Landing Pages
+                  </h3>
+                  <p class="service-desc" data-i18n="services.s1.desc">
+                    Sites institucionais, one-pages e landing pages responsivas,
+                    pensadas para carregar rápido e orientar a conversão.
+                  </p>
+                </div>
+                <span class="service-discipline" data-i18n="services.s1.tag">
+                  INTERFACE / WEB
+                </span>
+              </article>
+
+              <article class="service-card">
+                <div class="service-card-top">
+                  <div class="service-icon-box">
+                    <img
+                      src="./assets/service-automation.svg"
+                      alt=""
+                      class="service-icon-img"
+                    />
+                  </div>
+                  <span class="service-num">02</span>
+                </div>
+                <div class="service-body">
+                  <h3 class="service-title" data-i18n="services.s2.title">
+                    Automação &amp; Software
+                  </h3>
+                  <p class="service-desc" data-i18n="services.s2.desc">
+                    Scripts em Python, aplicações em C#, lógica de controle para
+                    CLPs e ferramentas para rotinas técnicas.
+                  </p>
+                </div>
+                <span class="service-discipline" data-i18n="services.s2.tag">
+                  CONTROLE / SOFTWARE
+                </span>
+              </article>
+
+              <article class="service-card">
+                <div class="service-card-top">
+                  <div class="service-icon-box">
+                    <img
+                      src="./assets/service-offset.svg"
+                      alt=""
+                      class="service-icon-img"
+                    />
+                  </div>
+                  <span class="service-num">03</span>
+                </div>
+                <div class="service-body">
+                  <h3 class="service-title" data-i18n="services.s3.title">
+                    Design Gráfico &amp; Offset
+                  </h3>
+                  <p class="service-desc" data-i18n="services.s3.desc">
+                    Pré-impressão, fechamento de arquivos, embalagens, facas de
+                    corte e identidade visual industrial.
+                  </p>
+                </div>
+                <span class="service-discipline" data-i18n="services.s3.tag">
+                  IMPRESSÃO / OFFSET
+                </span>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- 02 / Portfolio -->
+        <section id="portfolio" class="section-surface-light portfolio-section">
+          <div class="section-inner portfolio-inner">
+            <div class="section-header">
+              <span class="eyebrow eyebrow-light" data-i18n="portfolio.eyebrow">
+                02 / PORTFÓLIO
+              </span>
+              <h2 class="section-title section-title-light" data-i18n="portfolio.title">
+                Projetos em destaque
+              </h2>
+              <p
+                class="section-subtitle section-subtitle-light"
+                data-i18n="portfolio.subtitle"
+              >
+                Seleção de frentes que conectam interface, eletrônica e produção gráfica.
+              </p>
+            </div>
+
+            <div class="portfolio-interactive">
+              <div
+                class="portfolio-filters"
+                role="tablist"
+                aria-label="Filtros do portfólio"
+                id="portfolio-filters"
+              >
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected="true"
+                  class="filter-chip active"
+                  data-filter="all"
+                  data-i18n="portfolio.filters.all"
+                >
+                  Todos
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected="false"
+                  class="filter-chip"
+                  data-filter="web"
+                  data-i18n="portfolio.filters.web"
+                >
+                  Web &amp; Landing Pages
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected="false"
+                  class="filter-chip"
+                  data-filter="automation"
+                  data-i18n="portfolio.filters.automation"
+                >
+                  Automação &amp; Hardware
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected="false"
+                  class="filter-chip"
+                  data-filter="offset"
+                  data-i18n="portfolio.filters.offset"
+                >
+                  Design &amp; Offset
+                </button>
+              </div>
+
+              <p class="portfolio-count" id="portfolio-count">
+                03 / PROJETOS SELECIONADOS
+              </p>
+
+              <div class="portfolio-grid" id="portfolio-grid"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 03 / Differential -->
+        <section id="diferencial" class="section-dark differential-section">
+          <div class="section-inner differential-inner">
+            <div class="identity-plate">
+              <div class="plate-header">
+                <span class="plate-fig" data-i18n="diff.figTop">
+                  FIG 02 / ASSINATURA
+                </span>
+                <span class="plate-code">MKR—02</span>
+              </div>
+
+              <div class="plate-logo-wrap">
+                <img
+                  src="./assets/mkr-logo-card.svg"
+                  alt="MKR"
+                  class="plate-logo-img"
+                />
+              </div>
+
+              <div class="plate-footer" data-i18n="diff.figBottom">
+                ENGENHARIA APLICADA À PRODUÇÃO
+              </div>
+            </div>
+
+            <div class="differential-copy">
+              <span class="eyebrow eyebrow-dark" data-i18n="diff.eyebrow">
+                03 / DIFERENCIAL
+              </span>
+              <h2 class="section-title section-title-dark" data-i18n="diff.title">
+                Precisão que chega à produção.
+              </h2>
+              <p
+                class="section-subtitle section-subtitle-dark"
+                data-i18n="diff.description"
+              >
+                Decisões técnicas desde o início evitam retrabalho e garantem
+                entregas prontas para operar no navegador, no equipamento ou na gráfica.
+              </p>
+              <div class="differential-tags">
+                <span class="differential-tag" data-i18n="diff.t1">Performance</span>
+                <span class="differential-tag" data-i18n="diff.t2">Escalabilidade</span>
+                <span class="differential-tag" data-i18n="diff.t3">Experiência</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 04 / Process -->
+        <section id="processo" class="section-dark process-section">
+          <div class="section-inner process-inner">
+            <div class="section-header">
+              <span class="eyebrow eyebrow-dark" data-i18n="process.eyebrow">
+                04 / CICLO DE ENGENHARIA
+              </span>
+              <h2 class="section-title section-title-dark" data-i18n="process.title">
+                Nosso processo
+              </h2>
+              <p
+                class="section-subtitle section-subtitle-dark"
+                data-i18n="process.subtitle"
+              >
+                Quatro etapas, com critérios claros da primeira conversa à entrega.
+              </p>
+            </div>
+
+            <div class="process-grid">
+              <article class="process-card">
+                <div class="process-milestone">
+                  <span class="process-num">01</span>
+                  <span class="process-line" aria-hidden="true"></span>
+                  <img src="./assets/step-01.svg" alt="" class="process-icon" />
+                </div>
+                <h3 class="process-title" data-i18n="process.p1.title">
+                  Briefing &amp; Escopo
+                </h3>
+                <p class="process-summary" data-i18n="process.p1.summary">
+                  Definimos objetivos, requisitos e os critérios de entrega.
+                </p>
+              </article>
+
+              <article class="process-card">
+                <div class="process-milestone">
+                  <span class="process-num">02</span>
+                  <span class="process-line" aria-hidden="true"></span>
+                  <img src="./assets/step-02.svg" alt="" class="process-icon" />
+                </div>
+                <h3 class="process-title" data-i18n="process.p2.title">
+                  Design &amp; Protótipo
+                </h3>
+                <p class="process-summary" data-i18n="process.p2.summary">
+                  Validamos a proposta e os fluxos antes da produção.
+                </p>
+              </article>
+
+              <article class="process-card">
+                <div class="process-milestone">
+                  <span class="process-num">03</span>
+                  <span class="process-line" aria-hidden="true"></span>
+                  <img src="./assets/step-03.svg" alt="" class="process-icon" />
+                </div>
+                <h3 class="process-title" data-i18n="process.p3.title">
+                  Engenharia &amp; Código
+                </h3>
+                <p class="process-summary" data-i18n="process.p3.summary">
+                  Implementamos a solução, testamos e ajustamos os pontos críticos.
+                </p>
+              </article>
+
+              <article class="process-card">
+                <div class="process-milestone">
+                  <span class="process-num">04</span>
+                  <span class="process-line" aria-hidden="true"></span>
+                  <img src="./assets/step-04.svg" alt="" class="process-icon" />
+                </div>
+                <h3 class="process-title" data-i18n="process.p4.title">
+                  Entrega &amp; Deploy
+                </h3>
+                <p class="process-summary" data-i18n="process.p4.summary">
+                  Publicamos ou fechamos os arquivos com documentação para produção.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- 05 / Contact -->
+        <section id="contato" class="section-surface-dark contact-section">
+          <div class="section-inner contact-inner">
+            <div class="contact-copy">
+              <span class="eyebrow eyebrow-dark" data-i18n="contact.eyebrow">
+                05 / CONTATO
+              </span>
+              <h2 class="section-title section-title-dark" data-i18n="contact.title">
+                Pronto para tirar seu projeto do papel?
+              </h2>
+              <p
+                class="section-subtitle section-subtitle-dark"
+                data-i18n="contact.description"
+              >
+                Conte o que você precisa, em que fase está e qual prazo tem em mente.
+              </p>
+
+              <div class="contact-channels">
+                <a
+                  href="https://github.com/MikaelMKR"
+                  target="_blank"
+                  rel="noreferrer"
+                  class="channel-chip"
+                >
+                  <span>GitHub</span>
+                  <span class="channel-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a href="mailto:mikaelramostecno@gmail.com" class="channel-chip">
+                  <span data-i18n="contact.emailLabel">E-mail</span>
+                  <span class="channel-arrow" aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+
+            <form class="contact-form" id="contact-form">
+              <h3 class="form-title" data-i18n="contact.formTitle">
+                Sobre o seu projeto
+              </h3>
+
+              <div class="form-row">
+                <label class="form-field">
+                  <span class="form-label" data-i18n="contact.nameLabel">Nome</span>
+                  <input
+                    type="text"
+                    name="name"
+                    id="form-name"
+                    required
+                    class="form-input"
+                    placeholder="Seu nome"
+                  />
+                </label>
+
+                <label class="form-field">
+                  <span class="form-label" data-i18n="contact.emailFieldLabel">
+                    E-mail
+                  </span>
+                  <input
+                    type="email"
+                    name="email"
+                    id="form-email"
+                    required
+                    class="form-input"
+                    placeholder="mikaelramostecno@gmail.com"
+                  />
+                </label>
+              </div>
+
+              <label class="form-field">
+                <span class="form-label" data-i18n="contact.typeLabel">
+                  Tipo de Projeto
+                </span>
+                <div class="form-select-wrap">
+                  <select
+                    name="projectType"
+                    id="form-type"
+                    required
+                    class="form-select"
+                  ></select>
+                  <span class="form-select-chevron" aria-hidden="true">⌄</span>
+                </div>
+              </label>
+
+              <label class="form-field">
+                <span class="form-label" data-i18n="contact.messageLabel">
+                  Mensagem
+                </span>
+                <textarea
+                  name="message"
+                  id="form-message"
+                  required
+                  class="form-textarea"
+                  placeholder="Descreva o que você quer criar."
+                ></textarea>
+              </label>
+
+              <div id="form-feedback-area" aria-live="polite"></div>
+
+              <button type="submit" class="btn btn-primary form-submit" id="form-submit-btn">
+                <span id="form-submit-text">Enviar mensagem</span>
+                <span class="btn-arrow" aria-hidden="true">→</span>
+              </button>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer class="section-dark site-footer">
+        <div class="section-inner footer-inner">
+          <div class="footer-top">
+            <div class="footer-identity">
+              <img
+                src="./assets/mkr-logo-nav.svg"
+                alt="MKR"
+                class="brand-logo-img"
+              />
+              <p class="footer-slogan" data-i18n="footer.slogan">
+                Projetado para funcionar. Não apenas para parecer.
+              </p>
+            </div>
+
+            <div class="footer-links">
+              <button
+                type="button"
+                class="footer-link"
+                data-scroll-to="servicos"
+                data-i18n="nav.services"
+              >
+                Serviços
+              </button>
+              <button
+                type="button"
+                class="footer-link"
+                data-scroll-to="portfolio"
+                data-i18n="nav.portfolio"
+              >
+                Portfólio
+              </button>
+              <button
+                type="button"
+                class="footer-link"
+                data-scroll-to="processo"
+                data-i18n="nav.process"
+              >
+                Processo
+              </button>
+              <button
+                type="button"
+                class="footer-link"
+                data-scroll-to="contato"
+                data-i18n="nav.contact"
+              >
+                Contato
+              </button>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <span class="footer-copy">© MKR</span>
+            <button
+              type="button"
+              class="back-to-top"
+              data-scroll-top
+              data-i18n="footer.backToTop"
+            >
+              Voltar ao topo ↑
+            </button>
+          </div>
+        </div>
+      </footer>
+
+      <!-- Project Details Modal -->
+      <div
+        class="modal-backdrop"
+        id="project-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-project-title"
+        hidden
+      >
+        <div class="modal-card" id="modal-card">
+          <div class="modal-header">
+            <span class="modal-category" id="modal-category"></span>
+            <button type="button" class="modal-close" id="modal-close-btn">
+              Fechar ×
+            </button>
+          </div>
+
+          <h3 id="modal-project-title" class="modal-title"></h3>
+          <p class="modal-description" id="modal-description"></p>
+
+          <span class="modal-scope-label" id="modal-scope-label"></span>
+          <p class="modal-scope-text" id="modal-scope-text"></p>
+
+          <div class="modal-actions">
+            <button type="button" class="btn btn-primary" id="modal-cta-btn">
+              <span id="modal-cta-text">Solicitar projeto similar</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
   </body>
 </html>
